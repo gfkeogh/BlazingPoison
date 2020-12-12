@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.28307.329
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30204.135
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazingPoison", "BlazingPoison\BlazingPoison.csproj", "{B8E6EC99-625A-49A9-8E95-BCF8549B64E4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazingPoison", "BlazingPoison.csproj", "{A89277FF-D20C-47B2-8A4F-719AA34E2BDD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{B8E6EC99-625A-49A9-8E95-BCF8549B64E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{B8E6EC99-625A-49A9-8E95-BCF8549B64E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{B8E6EC99-625A-49A9-8E95-BCF8549B64E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{B8E6EC99-625A-49A9-8E95-BCF8549B64E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A89277FF-D20C-47B2-8A4F-719AA34E2BDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A89277FF-D20C-47B2-8A4F-719AA34E2BDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A89277FF-D20C-47B2-8A4F-719AA34E2BDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A89277FF-D20C-47B2-8A4F-719AA34E2BDD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {A66B9DBE-D5EB-4324-8FDE-07FAFC7EA39F}
+		SolutionGuid = {5B13123A-30A0-4C78-906B-01BE59D33FA7}
 	EndGlobalSection
 EndGlobal
