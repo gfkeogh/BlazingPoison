@@ -1,4 +1,33 @@
-﻿body { padding: 0.5em 1em; font-family: Calibri,Arial,sans-serif; }
-.p1 { color:darkslategray; }
-.AddrTab { border-collapse: collapse; margin: 1em auto 0 auto; background-color:ghostwhite; }
-    .AddrTab td { padding: 2px 4px; border: 1px solid gray; }
+﻿body {
+    padding: 0.5em 1em;
+    font-family: Calibri,Arial,sans-serif;
+}
+
+.p1 {
+    color: darkslategray;
+}
+
+.AddrTab {
+    border-collapse: collapse;
+    margin: 1em auto 0 auto;
+    background-color: ghostwhite;
+}
+
+    .AddrTab td {
+        padding: 2px 4px;
+        border: 1px solid gray;
+    }
+
+.FactTab {
+    margin: 2em auto auto auto;
+}
+
+    .FactTab td {
+        padding: 0.5em 1em;
+    }
+
+.FactCell {
+    border: 1px solid gray;
+    background-color: ivory;
+    width: 40em;
+}

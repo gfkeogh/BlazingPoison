@@ -1,4 +1,6 @@
 ﻿@page "/"
+@using System.Text.Json;
+@inject HttpClient Client;
 
 <table class="t0">
     <tr>
@@ -34,13 +36,25 @@
     </div>
 </div>
 
-
 <table class="AddrTab">
     @foreach (string[] rowaddrs in Addresses)
     {
     <tr><td>@rowaddrs[0]</td><td>@rowaddrs[1]</td><td>@rowaddrs[2]</td><td>@rowaddrs[3]</td><td>@rowaddrs[4]</td></tr>
     }
 </table>
+
+<div>
+    <table class="FactTab">
+        <tr>
+            <td style="padding-right:2em;vertical-align:top;">
+                <button class="btn btn-primary btn-sm mt-1" @onclick="@RefreshColor">New Random Fact</button>
+            </td>
+            <td class="FactCell">
+                @Fact
+            </td>
+        </tr>
+    </table>
+</div>
 @code
 {
     string framever;
@@ -49,6 +63,7 @@
     string[] Suffixes = new string[] { "com", "net", "com", "net", "org", "com.au", "net.au", "org.au", "co.uk" };
     Random rand;
     const int AddrPerLine = 5;
+    string Fact;
 
     protected override void OnInitialized()
     {
@@ -59,10 +74,27 @@
         RefreshAddresses();
     }
 
+    protected override async Task OnInitializedAsync()
+    {
+        await GetFact();
+    }
 
     void RefreshAddresses()
     {
         Addresses = Enumerable.Range(0, rand.Next(20, 40)).Select(n => Enumerable.Range(0, AddrPerLine).Select(j => JunkAddr()).ToArray()).ToArray();
+    }
+
+    async Task RefreshColor()
+    {
+        await GetFact();
+    }
+
+    async Task GetFact()
+    {
+        Fact = "Loading...";
+        string json = await Client.GetStringAsync("https://uselessfacts.jsph.pl/random.json?language=en");
+        var jd = JsonDocument.Parse(json);
+        Fact = jd.RootElement.GetProperty("text").GetString();
     }
 
     string JunkAddr()

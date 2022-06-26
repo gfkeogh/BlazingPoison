@@ -1,9 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
 
 	<PropertyGroup>
-		<Version>1.0.4</Version>
+		<Version>1.0.5</Version>
 		<TargetFramework>net6.0</TargetFramework>
-		<InformationalVersion>2022-06-23 18:36 GMT+10</InformationalVersion>
+		<InformationalVersion>2022-06-26 16:51 GMT+10</InformationalVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
