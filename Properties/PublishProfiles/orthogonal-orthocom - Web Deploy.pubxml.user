@@ -6,7 +6,8 @@ by editing this MSBuild file. In order to learn more about this please visit htt
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <TimeStampOfAssociatedLegacyPublishXmlFile />
-    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAUqLfYhR6JkatMT6A//smJgAAAAACAAAAAAADZgAAwAAAABAAAAAPMuI40DAuHy1xCyR0PsxFAAAAAASAAACgAAAAEAAAABANVJiy+tDby2LIa2v/NsaAAAAAy149dQ5sJwiF0beLdv/QtvmGKL+SjeRB30spwJQ6pEnpnCXe+iyUIvsJCRXMdXZAyGOo52lYkjfH6pIRn7Y4zRO9QoIvcwMxCxn9Iy8qUpE61Egk0YpFNqq8TBpjynWPXOR1Nn0jTKb4b80Y+5Lz4kX9yWBMTD/WWcHH1DdE07gUAAAALv5MJ0l9sasmRkisNGoqjhzW8Pk=</EncryptedPassword>
-    <History>True|2022-06-26T06:52:42.5524900Z;True|2022-06-23T18:39:31.5994540+10:00;True|2022-03-12T13:07:58.0445125+11:00;False|2022-03-12T13:06:27.9982713+11:00;True|2022-02-03T21:18:28.6014838+11:00;</History>
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAy4A3FjYh+Uerm+hpa+itIgAAAAACAAAAAAADZgAAwAAAABAAAADssunLkA7LGfLHXT8epjg8AAAAAASAAACgAAAAEAAAAMKoUJzkkmJt9gxZ5BbEeB2AAAAAfHotUJuqEdZ/JPy5X0VcYj6LducIxXq2ipWYiPAUgHAdy0eeYIuhlNHpgv3vnj6LuJq/NIkTCdMcqnEPOmIozIWkJxOzDlfc2+Tt3Mkokivkbi2CKdGb7n4LQPNu3Y0TvnqAERiWsrgl5Dti06V8t8H0AcTwVRntPeGU2viueoUUAAAApx9gMrDVHBU1DPANwv/GLHFwLaY=</EncryptedPassword>
+    <History>True|2022-10-13T09:51:49.4697649Z;False|2022-10-13T20:50:53.3773931+11:00;True|2022-06-26T16:52:42.5524900+10:00;True|2022-06-23T18:39:31.5994540+10:00;True|2022-03-12T13:07:58.0445125+11:00;False|2022-03-12T13:06:27.9982713+11:00;True|2022-02-03T21:18:28.6014838+11:00;</History>
+    <LastFailureDetails />
   </PropertyGroup>
 </Project>
