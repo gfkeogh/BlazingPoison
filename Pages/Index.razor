@@ -2,25 +2,23 @@
 @using System.Text.Json;
 @inject HttpClient Client;
 
-<table class="t0">
-    <tr>
-        <td class="c11"><span class="infpfx">Nancy Street Network &mdash;</span> <!-- #BeginEditable "title" -->Blazing P0ison<!-- #EndEditable --></td>
-        <td class="c12">www.orthogonal.com.au</td>
-        <td class="c13" rowspan="2">
-            <a href="http://www.orthogonal.com.au/index.htm">
-                <img height="67" src="http://www.orthogonal.com.au/img/op_logo.png" width="68" class="CLogo">
-            </a>
-        </td>
-    </tr>
-    <tr>
-        <td class="c21">
-            <a href="http://www.orthogonal.com.au/index.htm" title="Home Page">Home</a> |
-            <a href="http://www.orthogonal.com.au/toc.htm" title="Table of Contents">TOC</a> | <a href="#" onclick="GoRand();">Random Page</a>
-        </td>
-        <td class="c22">
-            <!-- #BeginEditable "crumb" --><!-- #EndEditable -->
-        </td>
-    </tr>
+<table class="HTab">
+  <tr>
+    <td><span>Nancy Street Network &ndash;</span> <span>Blazing P0ison</span></td>
+    <td>www.orthogonal.com.au</td>
+    <td rowspan="2">
+      <a href="../index.htm">
+        <img src="http://www.orthogonal.com.au/img/op_logo.png">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="../index.htm" title="Home Page">Home</a> |
+      <a href="../toc.htm" title="Table of Contents">TOC</a> | <a href="#" onclick="GoRand();">Random Page</a>
+    </td>
+    <td><!-- crumb --></td>
+  </tr>
 </table>
 
 <div class="alert alert-info" style="margin:1em 10% auto 10%;">
