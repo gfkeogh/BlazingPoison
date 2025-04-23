@@ -3,7 +3,6 @@
 	<PropertyGroup>
 		<Version>2.0.2</Version>
 		<TargetFramework>net9.0</TargetFramework>
-		<InformationalVersion>2025-04-07 09:21 GMT+10</InformationalVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
