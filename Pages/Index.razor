@@ -95,9 +95,18 @@
   async Task GetFact()
   {
     Fact = "Loading...";
-    string json = await Client.GetStringAsync("https://uselessfacts.jsph.pl/random.json?language=en");
-    var jd = JsonDocument.Parse(json);
-    Fact = jd.RootElement.GetProperty("text").GetString();
+    using var client = new HttpClient();
+    var resp = await client.GetAsync("https://uselessfacts.jsph.pl/api/v2/facts/random?language=en");
+    if (resp.StatusCode != System.Net.HttpStatusCode.OK)
+    {
+      Fact = $"Bad response code {resp.StatusCode}";
+      //string json = await Client.GetStringAsync("https://uselessfacts.jsph.pl/api/v2/facts/random?language=en");
+      //var jd = JsonDocument.Parse(json);
+      //Fact = jd.RootElement.GetProperty("text").GetString();
+      return;
+    }
+    string json = await resp.Content.ReadAsStringAsync();
+    Fact = json;
   }
 
   string JunkAddr()
