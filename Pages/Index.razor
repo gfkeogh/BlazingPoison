@@ -100,13 +100,11 @@
     if (resp.StatusCode != System.Net.HttpStatusCode.OK)
     {
       Fact = $"Bad response code {resp.StatusCode}";
-      //string json = await Client.GetStringAsync("https://uselessfacts.jsph.pl/api/v2/facts/random?language=en");
-      //var jd = JsonDocument.Parse(json);
-      //Fact = jd.RootElement.GetProperty("text").GetString();
       return;
     }
     string json = await resp.Content.ReadAsStringAsync();
-    Fact = json;
+    using var doc = JsonDocument.Parse(json);
+    Fact = doc.RootElement.GetProperty("text").GetString();
   }
 
   string JunkAddr()
